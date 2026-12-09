@@ -1,0 +1,7 @@
+1) open cmd from folder and hit:
+
+.\Start_Jupyter.cmd
+
+2) From Next Time for opening:
+
+py -m notebook
